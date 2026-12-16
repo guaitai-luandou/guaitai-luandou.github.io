@@ -163,7 +163,7 @@ function read(){try{return JSON.parse(localStorage.getItem(key))}catch{return nu
 function buttons(el,list){el.replaceChildren();for(let [s,f] of list){let b=document.createElement('button');b.textContent=s;b.onclick=e=>{e.stopPropagation();f()};el.append(b)}}
 function freeze(){keys={};to=arrive=null;vel=motion=sprint=0}
 function modal(head,body,list=[]){freeze();$('book').hidden=false;$('top').hidden=true;let a=$('page');a.replaceChildren();for(let [tag,s] of [['h2',head],['p',body]]){let p=document.createElement(tag);p.textContent=s;a.append(p)}let row=document.createElement('div');a.append(row);buttons(row,[...list,['返回',closeBook]])}
-const verses=['我把胸口烂洞补上，','还给昨天补了一枪，','爱不爱了那又怎样，','你早已经如愿以偿。','一眨眼就习以为常，','如果能给回忆松绑，','往后别提别来无恙，','昔日的光把我灼伤。'];
+const verses=['我把胸口烂洞补上，','还给昨天补了一枪，','爱不爱了那又怎样，','你早已经如愿以偿。','一眨眼就习以为常，','如果能给回忆松绑，','往后别提别来无恙，','希望只会把我灼伤。'];
 let letterOpen=false;
 let wrapping=null;
 function foldedCup(unwrap,done){
